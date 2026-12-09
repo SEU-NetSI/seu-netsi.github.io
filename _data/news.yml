@@ -1,57 +1,66 @@
 
+- date: "Nov. 27, 2026"
+  headline: "Our paper `<a href='https://doi.org/10.1016/j.comnet.2026.112996'>Joint horizontal-vertical speed optimization for energy-efficient UAV data collection</a>' was published in Elsevier Computer Networks (COMNET)."
+
 - date: Sept. 25, 2026
-  headline: "Our paper `DialBandit: Adaptive Sequential Search with Tunable Evaluation Fidelity' was accepted by NeurIPS 2026."
+  headline: "Our paper `<a href='https://fengshan.seu-netsi.net/papers/HLS-NeurIPS26.pdf'>DialBandit: Adaptive Sequential Search with Tunable Evaluation Fidelity</a>' was accepted by NeurIPS 2026."
 
 - date: Aug. 14, 2026
-  headline: "Our paper `AirLoc: A QoS-aware Mobile Location Service Framework via UAV-assisted LoRa Networks' was accepted by IEEE Transactions on Services Computing (TSC)."
+  headline: "Our paper `<a href='https://doi.org/10.1109/TSC.2026.3725677'>AirLoc: A QoS-aware Mobile Location Service Framework via UAV-assisted LoRa Networks</a>' was accepted by IEEE Transactions on Services Computing (TSC)."
 
 - date: Aug. 3, 2026
-  headline: "Our paper `Enhancing Routing in Dynamic and Dense Networks through UWB Swarm Ranging for Embodied Intelligence' was accepted by Elsevier Computer Networks (COMNET)."
+  headline: "Our paper `<a href='https://doi.org/10.1016/j.comnet.2026.112648'>Enhancing Routing in Dynamic and Dense Networks through UWB Swarm Ranging for Embodied Intelligence</a>' was accepted by Elsevier Computer Networks (COMNET)."
+
+- date: "May 10, 2026"
+  headline: "Our paper `<a href='https://doi.org/10.1109/TNSM.2026.3693266'>Balancing Timeliness and Accuracy: A Hybrid Data-Control Plane Framework for Volumetric DDoS Defense in IoT</a>' was published in IEEE Transactions on Network and Service Management (TNSM)."
 
 - date: Apr 26, 2026
-  headline: "Our paper `SLIM+: Jointly Optimizing EIV Placement and UAV Fleet Sizing for Deadline-Driven Tasks' was accepted by IEEE Transactions on Mobile Computing (TMC)."
+  headline: "Our paper `<a href='https://doi.org/10.1109/TMC.2026.3690854'>SLIM+: Jointly Optimizing EIV Placement and UAV Fleet Sizing for Deadline-Driven Tasks</a>' was accepted by IEEE Transactions on Mobile Computing (TMC)."
 
 - date: Mar 17, 2026
-  headline: "Our paper `Ballet in Sky: Online Satellite Downlink with Joint ISL Balancing and GS Selection under Uncertainty' was accepted by IEEE SECON 2026."
+  headline: "Our paper `<a href='https://doi.org/10.1109/SECON68281.2026.11579129'>Ballet in Sky: Online Satellite Downlink with Joint ISL Balancing and GS Selection under Uncertainty</a>' was accepted by IEEE SECON 2026."
 
 - date: Mar 13, 2026
-  headline: "Our paper `ODGMAC: On-demand Grouping-based MAC for Dense IoT Networks' was accepted by IEEE Transactions on Mobile Computing (TMC)."
+  headline: "Our paper `<a href='https://doi.org/10.1109/TMC.2026.3673836'>ODGMAC: On-demand Grouping-based MAC for Dense IoT Networks</a>' was accepted by IEEE Transactions on Mobile Computing (TMC)."
   
 - date: Dec 8, 2025
-  headline: "Our paper `Optimal Swarm Ranging Protocol for Dynamic and Dense Ultra-Wideband Networks' was accepted by IEEE INFOCOM 2026."
+  headline: "Our paper `<a href='https://doi.org/10.1109/INFOCOM59046.2026.11571171'>Optimal Swarm Ranging Protocol for Dynamic and Dense Ultra-Wideband Networks</a>' was accepted by IEEE INFOCOM 2026."
 
 - date: Dec 8, 2025
-  headline: "Our paper `RESCUE: Opportunistic Online Scheduling of Model Retraining on Underutilized Edges' was accepted by IEEE INFOCOM 2026."
+  headline: "Our paper `<a href='https://doi.org/10.1109/INFOCOM59046.2026.11571203'>RESCUE: Opportunistic Online Scheduling of Model Retraining on Underutilized Edges</a>' was accepted by IEEE INFOCOM 2026."
 
 - date: Oct 25, 2025
   headline: "SEU NetSI has invited Professor Guido de Croon from Delft University of Technology to give a presentation titled Neuromorphic AI for autonomous flight of tiny drones and also arranged a visit to our laboratory."
 
 - date: Oct 15, 2025
-  headline: "Our paper `From Docking Station to Docking Station: Completing Tasks in Minimum Time by Cooperative UAV Fleets' was accepted by ICPADS 2025."
+  headline: "Our paper `<a href='https://doi.org/10.1109/ICPADS67057.2025.11323001'>From Docking Station to Docking Station: Completing Tasks in Minimum Time by Cooperative UAV Fleets</a>' was accepted by ICPADS 2025."
 
 - date: July 22, 2025
-  headline: "Our paper `面向移动信号源追踪的高斯过程时空建模与无人机在线飞行规划算法' was accepted by 计算机学报."
+  headline: "Our paper `<a href='https://doi.org/10.11897/SP.J.1016.2025.02695'>面向移动信号源追踪的高斯过程时空建模与无人机在线飞行规划算法</a>' was accepted by 计算机学报."
 
 - date: July 17, 2025
-  headline: "Our paper `Optimizing Joint Speed and Altitude Schedule for UAV Data Collection in Low-Altitude Airspace' was accepted by IEEE Transactions on Mobile Computing (TMC)."
+  headline: "Our paper `<a href='https://doi.org/10.1109/TMC.2025.3591698'>Optimizing Joint Speed and Altitude Schedule for UAV Data Collection in Low-Altitude Airspace</a>' was accepted by IEEE Transactions on Mobile Computing (TMC)."
 
 - date: June 15, 2025
   headline: "Our paper `<a href='https://shushuai3.github.io/autonomous-swarm/'>Onboard Ranging-based Relative Localization and Stability for Lightweight Aerial Swarms</a>' was conditionally accepted by IEEE Robotics and Automation Letters (RA-L)."
 
 - date: June 11, 2025
-  headline: "Our paper `ASSUME: An Optimal Algorithm to Minimize UAV Energy by Altitude and Speed Schedulin' was accepted by IEEE Transactions on Mobile Computing (TMC)."
+  headline: "Our paper `<a href='https://doi.org/10.1109/tmc.2025.3581929'>ASSUME: An Optimal Algorithm to Minimize UAV Energy by Altitude and Speed Scheduling</a>' was accepted by IEEE Transactions on Mobile Computing (TMC)."
 
 - date: May 30, 2025
-  headline: "Our paper `SLIM: Scheduling Deadline-Driven Tasks with a Minimum Number of UAVs' was accepted by IEEE/ACM IWQoS 2025."
+  headline: "Our paper `<a href='https://doi.org/10.1109/IWQoS65803.2025.11143433'>SLIM: Scheduling Deadline-Driven Tasks with a Minimum Number of UAVs</a>' was accepted by IEEE/ACM IWQoS 2025."
 
 - date: May 26, 2025
-  headline: "Our paper `Optimal Adaptive Scheduling to Maximize Throughput for Battery Constrained Time-varying RF-Powered Systems' was accepted by Elsevier Computer Networks (COMNET)."
+  headline: "Our paper `<a href='https://doi.org/10.1016/j.comnet.2025.111414'>Optimal Adaptive Scheduling to Maximize Throughput for Battery Constrained Time-varying RF-Powered Systems</a>' was accepted by Elsevier Computer Networks (COMNET)."
+
+- date: "Feb. 16, 2025"
+  headline: "Our paper `<a href='https://doi.org/10.1109/TSC.2025.3544130'>Leveraging Consortium Blockchain for Secure Cross-domain Data Sharing in Supply Chain Networks</a>' was published in IEEE Transactions on Services Computing (TSC)."
 
 - date: Sept. 4, 2024
   headline: "Our paper <a href='https://doi.org/10.1109/TMC.2024.3461708'>LI2: A New Learning-based Approach to Timely Monitoring of Points-of-Interest with UAV</a> was accepted by IEEE Transactions on Mobile Computing (TMC)."
 
 - date: July 2, 2024
-  headline: "Our paper <a href='https://www.sciencedirect.com/science/article/pii/S1389128624004444/pdfft?md5=6308b67825080070e341743ee562d3c8&pid=1-s2.0-S1389128624004444-main.pdf' target='_blank'>Leveraging lightweight blockchain for secure collaborative computing in UAV Ad-Hoc Networks</a> was accepted by <a href='https://www.sciencedirect.com/journal/computer-networks'>Elsevier Computer Networks (<b>COMNET</b>)</a>."
+  headline: "Our paper <a href='https://doi.org/10.1016/j.comnet.2024.110612' target='_blank'>Leveraging lightweight blockchain for secure collaborative computing in UAV Ad-Hoc Networks</a> was accepted by <a href='https://www.sciencedirect.com/journal/computer-networks'>Elsevier Computer Networks (<b>COMNET</b>)</a>."
 
 - date: May 20, 2024
   headline: "Our paper <a href='https://fengshan.seu-netsi.net/papers/SLJCWLD-JSAC24-extended.pdf' target='_blank'>Optimal Harvest-then-Transmit Scheduling for Throughput Maximization in Time-varying RF Powered Systems</a> was accepted by <a href='https://www.comsoc.org/publications/journals/ieee-jsac' target='_blank'>IEEE Journal on Selected Areas in Communications (JSAC)</a>."
