@@ -1,11 +1,27 @@
 
+- id: ZSY-CN26
+  year: 2026
+  authors: Haozhe Zhang, Feng Shan, and Ming Yang
+  title: "Joint horizontal-vertical speed optimization for energy-efficient UAV data collection"
+  pubinfo: "Elsevier Computer Networks (COMNET), (2026): 112996."
+  link:
+    paper: https://authors.elsevier.com/a/1oGJD_VbShr7ym
+    code: placeholder
+    slide: placeholder
+    video: placeholder
+    doi: https://doi.org/10.1016/j.comnet.2026.112996
+  highlight:
+    attr: 0
+  bibtex: placeholder
+  category: uavpathplan
+
 - id: HLS-NEURIPS26
   year: 2026
   authors: Jianping Huang, Xiang Liu, and Feng Shan
   title: "DialBandit: Adaptive Sequential Search with Tunable Evaluation Fidelity"
   pubinfo: "NeurIPS 2026, Sydney, Australia, December 8-10, 2026."
   link:
-    paper: placeholder
+    paper: https://fengshan.seu-netsi.net/papers/HLS-NeurIPS26.pdf
     code: placeholder
     slide: placeholder
     video: placeholder
@@ -15,17 +31,17 @@
   bibtex: placeholder
   category: edgescheduling
 
-- id: CXSXWYLJ-TSC26
+- id: CXSXWYWLJ-TSC26
   year: 2026
-  authors: Ciyuan Chen, Zhuqing Xu, Feng Shan, Runqun Xiong, Weizheng Wang, Zhimeng Yin, Junzhou Luo, and Xiaohua Jia
+  authors: Ciyuan Chen, Zhuqing Xu, Feng Shan, Runqun Xiong, Weizheng Wang, Zhimeng Yin, Ye Wei, Junzhou Luo, and Xiaohua Jia
   title: "AirLoc: A QoS-aware Mobile Location Service Framework via UAV-assisted LoRa Networks"
-  pubinfo: "IEEE Transactions on Services Computing (TSC), Accepted on Aug. 14, 2026."
+  pubinfo: "IEEE Transactions on Services Computing (TSC), vol. 19, no. 5, (2026): 3347-3360."
   link:
-    paper: placeholder
+    paper: https://fengshan.seu-netsi.net/papers/CXSXWYWLJ-TSC26.pdf
     code: placeholder
     slide: placeholder
     video: placeholder
-    doi: placeholder
+    doi: https://doi.org/10.1109/TSC.2026.3725677
   highlight: 
     attr: 0
   bibtex: placeholder
@@ -54,7 +70,7 @@
   title: "Balancing Timeliness and Accuracy: A Hybrid Data-Control Plane Framework for Volumetric DDoS Defense in IoT"
   pubinfo: "IEEE Transactions on Network and Service Management (TNSM), vol. 23, (2026): 4647-4662."
   link:
-    paper: placeholder
+    paper: https://fengshan.seu-netsi.net/papers/PYCSX-TNSM26.pdf
     code: placeholder
     slide: placeholder
     video: placeholder
@@ -68,9 +84,9 @@
   year: 2026
   authors: Jianping Huang, Feng Shan, and Junzhou Luo
   title: "SLIM+: Jointly Optimizing EIV Placement and UAV Fleet Sizing for Deadline-Driven Tasks"
-  pubinfo: "IEEE Transactions on Mobile Computing (TMC), Early Access, (06 May 2026)."
+  pubinfo: "IEEE Transactions on Mobile Computing (TMC), vol. 25, no. 10, (2026): 17210-17225."
   link:
-    paper: placeholder
+    paper: https://fengshan.seu-netsi.net/papers/HSL-TMC26.pdf
     code: placeholder
     slide: placeholder
     video: placeholder
@@ -90,7 +106,7 @@
     code: placeholder
     slide: https://fengshan.seu-netsi.net/papers/HLS-SECON26-slides.pdf
     video: placeholder
-    doi: placeholder
+    doi: https://doi.org/10.1109/SECON68281.2026.11579129
   highlight: 
     attr: 0
   bibtex: placeholder
@@ -102,7 +118,7 @@
   title: "ODGMAC: On-demand Grouping-based MAC for Dense IoT Networks"
   pubinfo: "IEEE Transactions on Mobile Computing (TMC), vol. 25, no. 9, (2026): 13638-13655."
   link:
-    paper: placeholder
+    paper: https://fengshan.seu-netsi.net/papers/ZWLYSL-TMC26.pdf
     code: placeholder
     slide: placeholder
     video: placeholder
@@ -122,7 +138,7 @@
     code: https://github.com/SEU-NetSI/crazyflie-firmware.git
     slide: https://fengshan.seu-netsi.net/papers/HSMLLWXL-INFOCOM26-slides.pdf
     video: placeholder
-    doi: placeholder
+    doi: https://doi.org/10.1109/INFOCOM59046.2026.11571171
   highlight: 
     attr: 1
     image: srv2-infocom26.png
@@ -142,7 +158,7 @@
     code: placeholder
     slide: https://fengshan.seu-netsi.net/papers/HLS-INFOCOM26-slides.pdf
     video: placeholder
-    doi: placeholder
+    doi: https://doi.org/10.1109/INFOCOM59046.2026.11571203
   highlight: 
     attr: 0
   bibtex: placeholder
@@ -164,17 +180,17 @@
   bibtex: placeholder
   category: uavpathplan
 
-- id: WHSGXL-TMC25
+- id: SZCCXLL-CJC25
   year: 2025
   authors: 单冯，张雅芬，陈慈媛，程玉莹，熊润群，凌振，罗军舟.
   title: "面向移动信号源追踪的高斯过程时空建模与无人机在线飞行规划算法"
-  pubinfo: "计算机学报，录用于2025年7月22日."
+  pubinfo: "计算机学报，第48卷，第11期，2025年11月."
   link:
-    paper: http://cjc.ict.ac.cn/online/onlinepaper/sf-20251114104306.pdf
+    paper: https://fengshan.seu-netsi.net/papers/SZCCXLL-CJC2025.pdf
     code: placeholder
     slide: placeholder
     video: placeholder
-    doi: http://cjc.ict.ac.cn/qwjs/view.asp?id=6137
+    doi: https://doi.org/10.11897/SP.J.1016.2025.02695
   highlight: 
     attr: 0
   bibtex: placeholder
@@ -186,7 +202,7 @@
   title: "Optimizing Joint Speed and Altitude Schedule for UAV Data Collection in Low-Altitude Airspace"
   pubinfo: "IEEE Transactions on Mobile Computing (<b>TMC</b>), vol. 24, no. 12, (2025): 13600-13614."
   link:
-    paper: placeholder
+    paper: https://fengshan.seu-netsi.net/papers/WHSGXL-TMC25.pdf
     code: placeholder
     slide: placeholder
     video: placeholder
@@ -228,7 +244,7 @@
   title: "ASSUME: An Optimal Algorithm to Minimize UAV Energy by Altitude and Speed Scheduling"
   pubinfo: "IEEE Transactions on Mobile Computing (<b>TMC</b>), vol. 24, no. 11, (2025): 11351-11368."
   link:
-    paper: placeholder
+    paper: https://fengshan.seu-netsi.net/papers/HSLXW-TMC25.pdf
     code: placeholder
     slide: placeholder
     video: placeholder
@@ -242,7 +258,7 @@
 - id: ZSWXL-COMNET25
   year: 2025
   authors: Fangyu Zhou, Feng Shan, Weiwei Wu, Runqun Xiong, and Junzhou Luo
-  title: "Optimal Adaptive Scheduling to Maximize Throughput for Battery Constrained Time-varying RF-Powered System"
+  title: "Optimal Adaptive Scheduling to Maximize Throughput for Battery Constrained Time-varying RF-Powered Systems"
   pubinfo: "Elsevier Computer Networks (<b>COMNET</b>), vol. 269 (2025): 111414."
   link:
     paper: https://fengshan.seu-netsi.net/papers/ZSWXL-CN25.pdf
@@ -271,25 +287,25 @@
   bibtex: placeholder
   category: uavpathplan
 
-- id: HWWYFSWL-TMC25
+- id: XCDPS-TSC25
   year: 2025
-  authors: Ziyao Huang, Weiwei Wu, Kui Wu, Hang Yuan, Chenchen Fu, Feng Shan, Jianping Wang, and Junzhou Luo
-  title: "LI2: A New Learning-based Approach to Timely Monitoring of Points-of-Interest with UAV,"
-  pubinfo: "IEEE Transactions on Mobile Computing (<b>TMC</b>), vol. 24, no. 1, (2025): 45-61."
+  authors: Runqun Xiong, Jing Cheng, Xirui Dong, Jiahang Pu, and Feng Shan
+  title: "Leveraging Consortium Blockchain for Secure Cross-domain Data Sharing in Supply Chain Networks"
+  pubinfo: "IEEE Transactions on Services Computing (<b>TSC</b>), vol. 18, no. 2, (2025): 897-911."
   link:
-    paper: placeholder
+    paper: https://fengshan.seu-netsi.net/papers/XCDPS-TSC25.pdf
     code: placeholder
     slide: placeholder
     video: placeholder
-    doi: https://doi.org/10.1109/TMC.2024.3461708
-  highlight: 
+    doi: https://doi.org/10.1109/TSC.2025.3544130
+  highlight:
     attr: 0
   bibtex: placeholder
-  category: uavpathplan
+  category: others
 
-- id: HWWYFSWL-TMC24
-  year: 2024
-  authors: Ziyao Huang, Weiwei Wu, Kui Wu, Hang Yuan, Chenchen Fu, Feng Shan, Jianping Wang, Luo Junzhou
+- id: HWWYFSWL-TMC25
+  year: 2025
+  authors: Ziyao Huang, Weiwei Wu, Kui Wu, Hang Yuan, Chenchen Fu, Feng Shan, Jianping Wang, and Junzhou Luo
   title: "LI2: A New Learning-based Approach to Timely Monitoring of Points-of-Interest with UAV"
   pubinfo: "IEEE Transactions on Mobile Computing (<b>TMC</b>), vol. 24, no. 1, (2025): 45-61."
   link:
@@ -323,13 +339,13 @@
   year: 2024
   authors: Feng Shan, Junzhou Luo, Qiao Jin, Liwen Cao, Weiwei Wu, Zhen Ling, and Fang Dong
   title: "Optimal Harvest-then-Transmit Scheduling for Throughput Maximization in Time-varying RF Powered Systems"
-  pubinfo: "IEEE Journal on Selected Areas in Communications (<b>JSAC</b>) early access."
+  pubinfo: "IEEE Journal on Selected Areas in Communications (<b>JSAC</b>), vol. 42, no. 11 (2024): 3140-3156."
   link:
     paper: https://fengshan.seu-netsi.net/papers/SLJCWLD-JSAC24-extended.pdf
     code: placeholder
     slide: placeholder
     video: placeholder
-    doi: https://ieeexplore.ieee.org/document/10654778
+    doi: https://doi.org/10.1109/JSAC.2024.3431569
   highlight: 
     attr: 0
   bibtex: placeholder
@@ -392,18 +408,26 @@
   title: Energy-Efficient General PoI-Visiting by UAV with a Practical Flight Energy Model
   pubinfo: "IEEE Transactions on Mobile Computing (<b>TMC</b>), vol. 22, no. 11, (2023): 6427-6444."
   link:
-    paper: https://fengshan.seu-netsi.net/papers/SHXDLW-TMC22p.pdf
+    paper: https://fengshan.seu-netsi.net/papers/SHXDLW-TMC23.pdf
     slide: placeholder
     video: placeholder
     code: placeholder
     doi: https://doi.org/10.1109/TMC.2022.3199237
   highlight: 
     attr: 0
+    image: energy2022.png
+    description: Unmanned aerial vehicles (UAVs) are being widely exploited for various applications. We summarize these UAV applications and formulate a problem, namely the general waypoint-based PoI-visiting problem. Since energy is critical due to the limited onboard storage capacity, we aim at minimizing flight energy consumption.
+    source: IEEE TMC 2023
+    link: https://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=10269771&punumber=7755
   bibtex: "@ARTICLE{shan2022tmc,
   author={Shan, Feng and Huang, Jianping and Xiong, Runqun and Dong, Fang and Luo, Junzhou and Wang, Suyang},
   journal={IEEE Transactions on Mobile Computing}, 
   title={Energy-Efficient General PoI-Visiting by UAV with a Practical Flight Energy Model}, 
   year={2023},
+  volume={22},
+  number={11},
+  pages={6427--6444},
+  publisher={IEEE},
   doi={10.1109/TMC.2022.3199237}
   }"
   category: uavpathplan
@@ -509,7 +533,7 @@
   link:
     paper: https://fengshan.seu-netsi.net/papers/HSXSL-ICCCN21p.pdf
     code: placeholder
-    slide: placeholder
+    slide: https://fengshan.seu-netsi.net/papers/HSXSL-ICCCN21_slides.pdf
     video: placeholder
     doi: https://doi.org/10.1109/ICCCN52240.2021.9522183
   bibtex: "@inproceedings{huang2021energy,
@@ -546,32 +570,6 @@
   pages={1758--1767},
   year={2020},
   organization={IEEE}
-}"
-  category: uavpathplan
-
-- id: shan2022energy
-  year: 2022
-  authors: Feng Shan, Jianping Huang, Runqun Xiong, Fang Dong, Junzhou Luo, and Suyang Wang
-  title: "Energy-Efficient General PoI-Visiting by UAV with a Practical Flight Energy Model"
-  pubinfo: "IEEE Transactions on Mobile Computing (<b>TMC</b>), vol. 22, no. 3 (2023): 6427-6444"
-  link: 
-    paper: https://fengshan.seu-netsi.net/papers/SHXDLW-TMC22p.pdf
-    code: placeholder
-    slide: placeholder
-    video: placeholder
-    doi: https://doi.org/10.1109/TMC.2022.3199237
-  highlight: 
-    attr: 0
-    image: energy2022.png
-    description: Unmanned aerial vehicles (UAVs) are being widely exploited for various applications. We summarize these UAV applications and formulate a problem, namely the general waypoint-based PoI-visiting problem. Since energy is critical due to the limited onboard storage capacity, we aim at minimizing flight energy consumption. 
-    source: IEEE TMC 2023
-    link: https://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=10269771&punumber=7755
-  bibtex: "@article{shan2022energy,
-  title={Energy-efficient general poi-visiting by uav with a practical flight energy model},
-  author={Shan, Feng and Huang, Jianping and Xiong, Runqun and Dong, Fang and Luo, Junzhou and Wang, Suyang},
-  journal={IEEE Transactions on Mobile Computing},
-  year={2022},
-  publisher={IEEE}
 }"
   category: uavpathplan
 
