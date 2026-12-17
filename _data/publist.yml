@@ -1,4 +1,20 @@
 
+- id: AZZ-ICLR27
+  year: 2027
+  authors: Sixu An, Anran Zhang, Jingyi Zhou, Jiahui Jin, Feng Shan, Bo Liu, and Xiangguo Sun
+  title: "TrustFlow: Counterfactual Information-flow Control for Reliable LLM-based Multi-Agent Collaboration"
+  pubinfo: "ICLR 2027, San Francisco, CA, USA, April 26-30, 2027, accepted on Dec. 17, 2026."
+  link:
+    paper: placeholder
+    code: placeholder
+    slide: placeholder
+    video: placeholder
+    doi: placeholder
+  highlight:
+    attr: 0
+  bibtex: placeholder
+  category: others
+
 - id: ZSY-CN26
   year: 2026
   authors: Haozhe Zhang, Feng Shan, and Ming Yang
